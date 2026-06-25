@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наши Проекты Домов</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="bg-gray-50 font-sans text-gray-800 antialiased overflow-x-hidden">
+ 
+    <nav class="bg-white fixed w-full z-30 top-0 start-0 border-b border-gray-100 shadow-xs">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+            <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+                <img src="/imges/windom logo 4.png" class="h-10 object-contain" alt="Logo" onerror="this.src='https://via.placeholder.com/150x40?text=WINDOM'"/>
+                <span class="self-center text-xl text-orange-500 font-bold tracking-wider">WIN</span>
+            </a>
+            
+            <button id="menu-toggle" type="button"
+                class="inline-flex items-center justify-center p-2.5 w-11 h-11 text-gray-800 rounded-lg border-2 border-gray-800 md:hidden hover:bg-gray-50 focus:outline-none transition-all cursor-pointer">
+                <span class="sr-only">Open main menu</span>
+                <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+            </button>
+            
+            <div class="hidden w-full md:block md:w-auto transition-all duration-300" id="navbar-default">
+                <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-gray-100 rounded-xl bg-white md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-transparent">
+                    <li><a href="../index.html" class="block py-3 px-4 md:p-0 text-orange-500 font-semibold rounded hover:bg-gray-50 md:hover:bg-transparent">Home</a></li>
+                    <li><a href="./allhouses.html" class="block py-3 px-4 md:p-0 text-orange-500 font-semibold rounded hover:bg-gray-50 md:hover:bg-transparent">All Houses</a></li>
+                    <li><a href="../group/groups.html" class="block py-3 px-4 md:p-0 text-orange-500 font-semibold rounded hover:bg-gray-50 md:hover:bg-transparent">Groups</a></li>
+                    <li><a href="../news/News.html" class="block py-3 px-4 md:p-0 text-orange-500 font-semibold rounded hover:bg-gray-50 md:hover:bg-transparent">News</a></li>
+                    <li><a href="../kontak/Contact.html" class="block py-3 px-4 md:p-0 text-orange-500 font-semibold rounded hover:bg-gray-50 md:hover:bg-transparent">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 py-6 mt-[100px]">
+        <div class="w-full rounded-2xl overflow-hidden shadow-lg border border-gray-100" data-aos="fade-down" data-aos-duration="1000">
+            <img src="../Rectangle 214.svg" alt="Современный дом" onerror="this.src='https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80'"
+                class="w-full h-[250px] sm:h-[400px] md:h-[500px] object-cover hover:scale-102 transition duration-700 ease-out">
+        </div>
+
+        <div class="mt-10 mb-8 text-center sm:text-left" data-aos="fade-right" data-aos-delay="200">
+            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-wide uppercase text-gray-900">
+                НАШИ <span class="text-orange-500">ПРОЕКТЫ ДОМОВ</span>
+            </h1>
+        </div>
+
+        <div class="flex flex-wrap justify-center sm:justify-start items-center gap-3 mb-6" data-aos="fade-up" data-aos-delay="400">
+            <button class="px-5 py-2 text-xs sm:text-sm font-medium border border-gray-200 rounded bg-white text-gray-600 hover:border-orange-400 hover:text-orange-500 transition cursor-pointer shadow-xs">1-х этажные</button>
+            <button class="px-5 py-2 text-xs sm:text-sm font-medium border border-gray-200 rounded bg-white text-gray-600 hover:border-orange-400 hover:text-orange-500 transition cursor-pointer shadow-xs">2-х этажные</button>
+            <button class="px-5 py-2 text-xs sm:text-sm font-medium border border-gray-200 rounded bg-white text-gray-600 hover:border-orange-400 hover:text-orange-500 transition cursor-pointer shadow-xs">Таунхаусы</button>
+            <button class="px-5 py-2 text-xs sm:text-sm font-medium border border-gray-800 rounded bg-white text-gray-800 hover:border-orange-500 hover:text-orange-500 transition flex items-center gap-2 cursor-pointer shadow-xs">
+                На карте <i class="fa-solid fa-map-location-dot text-gray-500"></i>
+            </button>
+            <button class="px-6 py-2 text-xs sm:text-sm font-medium bg-orange-500 text-white rounded hover:bg-orange-600 transition cursor-pointer shadow-md shadow-orange-500/20">Все дома</button>
+        </div>
+    </main>
+
+    <section class="max-w-7xl mx-auto px-4 py-12">
+        <div class="text-center mb-8" data-aos="fade-up">
+            <h2 class="text-3xl font-bold tracking-wide uppercase">
+                НАШИ <span class="text-orange-500">ПРОЕКТЫ ДОМОВ</span>
+            </h2>
+            <p class="text-gray-500 text-sm mt-2">Главная - Дома</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-white border border-orange-100 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                <img src="../Rectangle 122.svg" alt="Win-1" onerror="this.src='https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=600&q=80'" class="w-full h-56 object-cover">
+                <div class="p-5">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-lg font-bold text-gray-900">Win-1</h3>
+                        <span class="text-orange-500 font-bold">13 800 000 ₽</span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-5">
+                        <li><i class="fa-solid fa-house text-orange-400 w-5"></i> Площадь дома - 139,0 м2</li>
+                        <li><i class="fa-solid fa-chart-area text-orange-400 w-5"></i> Площадь участка - 5,1 sot.</li>
+                        <li><i class="fa-solid fa-file-contract text-orange-400 w-5"></i> Тип участка - ИЖС</li>
+                        <li><i class="fa-solid fa-layer-group text-orange-400 w-5"></i> Количество этажей - 2</li>
+                        <li><i class="fa-solid fa-bed text-orange-400 w-5"></i> Количество комнат - 5</li>
+                    </ul>
+                    <button onclick="openModal('Win-1', '13 800 000 ₽', '139,0 м²', '5,1 сот.', '2', '5', 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=600&q=80')"
+                        class="w-full border border-orange-400 text-gray-800 hover:bg-orange-500 hover:text-white font-medium py-2 rounded transition duration-200 text-sm cursor-pointer">
+                        Детали проекта
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-orange-100 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                <img src="../Rectangle 122 (1).svg" alt="Win-2" onerror="this.src='https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80'" class="w-full h-56 object-cover">
+                <div class="p-5">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-lg font-bold text-gray-900">Win-2</h3>
+                        <span class="text-orange-500 font-bold">14 500 000 ₽</span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-5">
+                        <li><i class="fa-solid fa-house text-orange-400 w-5"></i> Площадь дома - 139,0 м2</li>
+                        <li><i class="fa-solid fa-chart-area text-orange-400 w-5"></i> Площадь участка - 5,1 sot.</li>
+                        <li><i class="fa-solid fa-file-contract text-orange-400 w-5"></i> Тип участка - ИЖС</li>
+                        <li><i class="fa-solid fa-layer-group text-orange-400 w-5"></i> Количество этажей - 2</li>
+                        <li><i class="fa-solid fa-bed text-orange-400 w-5"></i> Количество комнат - 5</li>
+                    </ul>
+                    <button onclick="openModal('Win-2', '14 500 000 ₽', '139,0 м²', '5,1 сот.', '2', '5', 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80')"
+                        class="w-full border border-orange-400 text-gray-800 hover:bg-orange-500 hover:text-white font-medium py-2 rounded transition duration-200 text-sm cursor-pointer">
+                        Детали проекта
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-orange-100 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                <img src="../Rectangle 122 (2).svg" alt="Win-3" onerror="this.src='https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=600&q=80'" class="w-full h-56 object-cover">
+                <div class="p-5">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-lg font-bold text-gray-900">Win-3</h3>
+                        <span class="text-orange-500 font-bold">18 500 000 ₽</span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-5">
+                        <li><i class="fa-solid fa-house text-orange-400 w-5"></i> Площадь дома - 139,0 м2</li>
+                        <li><i class="fa-solid fa-chart-area text-orange-400 w-5"></i> Площадь участка - 5,1 sot.</li>
+                        <li><i class="fa-solid fa-file-contract text-orange-400 w-5"></i> Тип участка - ИЖС</li>
+                        <li><i class="fa-solid fa-layer-group text-orange-400 w-5"></i> Количество этажей - 2</li>
+                        <li><i class="fa-solid fa-bed text-orange-400 w-5"></i> Количество комнат - 5</li>
+                    </ul>
+                    <button onclick="openModal('Win-3', '18 500 000 ₽', '139,0 м²', '5,1 сот.', '2', '5', 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=600&q=80')"
+                        class="w-full border border-orange-400 text-gray-800 hover:bg-orange-500 hover:text-white font-medium py-2 rounded transition duration-200 text-sm cursor-pointer">
+                        Детали проекта
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-orange-100 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                <img src="../Rectangle 122 (3).svg" alt="Win-4" onerror="this.src='https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80'" class="w-full h-56 object-cover">
+                <div class="p-5">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-lg font-bold text-gray-900">Win-4</h3>
+                        <span class="text-orange-500 font-bold">14 700 000 ₽</span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-5">
+                        <li><i class="fa-solid fa-house text-orange-400 w-5"></i> Площадь дома - 139,0 м2</li>
+                        <li><i class="fa-solid fa-chart-area text-orange-400 w-5"></i> Площадь участка - 5,1 sot.</li>
+                        <li><i class="fa-solid fa-file-contract text-orange-400 w-5"></i> Тип участка - ИЖС</li>
+                        <li><i class="fa-solid fa-layer-group text-orange-400 w-5"></i> Количество этажей - 2</li>
+                        <li><i class="fa-solid fa-bed text-orange-400 w-5"></i> Количество комнат - 5</li>
+                    </ul>
+                    <button onclick="openModal('Win-4', '14 700 000 ₽', '139,0 м²', '5,1 сот.', '2', '5', 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80')"
+                        class="w-full border border-orange-400 text-gray-800 hover:bg-orange-500 hover:text-white font-medium py-2 rounded transition duration-200 text-sm cursor-pointer">
+                        Детали проекта
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-orange-100 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                <img src="../Rectangle 122 (4).svg" alt="Win-5" onerror="this.src='https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=600&q=80'" class="w-full h-56 object-cover">
+                <div class="p-5">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-lg font-bold text-gray-900">Win-5</h3>
+                        <span class="text-orange-500 font-bold">19 890 000 ₽</span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-5">
+                        <li><i class="fa-solid fa-house text-orange-400 w-5"></i> Площадь дома - 139,0 м2</li>
+                        <li><i class="fa-solid fa-chart-area text-orange-400 w-5"></i> Площадь участка - 5,1 sot.</li>
+                        <li><i class="fa-solid fa-file-contract text-orange-400 w-5"></i> Тип участка - ИЖС</li>
+                        <li><i class="fa-solid fa-layer-group text-orange-400 w-5"></i> Количество этажей - 2</li>
+                        <li><i class="fa-solid fa-bed text-orange-400 w-5"></i> Количество комнат - 5</li>
+                    </ul>
+                    <button onclick="openModal('Win-5', '19 890 000 ₽', '139,0 м²', '5,1 сот.', '2', '5', 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=600&q=80')"
+                        class="w-full border border-orange-400 text-gray-800 hover:bg-orange-500 hover:text-white font-medium py-2 rounded transition duration-200 text-sm cursor-pointer">
+                        Детали проекта
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-orange-100 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                <img src="../Rectangle 122 (5).svg" alt="Win-6" onerror="this.src='https://images.unsplash.com/photo-1602941525421-8f8b81d3edbb?auto=format&fit=crop&w=600&q=80'" class="w-full h-56 object-cover">
+                <div class="p-5">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-lg font-bold text-gray-900">Win-6</h3>
+                        <span class="text-orange-500 font-bold">16 300 000 ₽</span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-5">
+                        <li><i class="fa-solid fa-house text-orange-400 w-5"></i> Площадь дома - 139,0 м2</li>
+                        <li><i class="fa-solid fa-chart-area text-orange-400 w-5"></i> Площадь участка - 5,1 sot.</li>
+                        <li><i class="fa-solid fa-file-contract text-orange-400 w-5"></i> Тип участка - ИЖС</li>
+                        <li><i class="fa-solid fa-layer-group text-orange-400 w-5"></i> Количество этажей - 2</li>
+                        <li><i class="fa-solid fa-bed text-orange-400 w-5"></i> Количество комнат - 5</li>
+                    </ul>
+                    <button onclick="openModal('Win-6', '16 300 000 ₽', '139,0 м²', '5,1 сот.', '2', '5', 'https://images.unsplash.com/photo-1602941525421-8f8b81d3edbb?auto=format&fit=crop&w=600&q=80')"
+                        class="w-full border border-orange-400 text-gray-800 hover:bg-orange-500 hover:text-white font-medium py-2 rounded transition duration-200 text-sm cursor-pointer">
+                        Детали проекта
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 py-16">
+        <div class="flex items-center gap-4 mb-10" data-aos="fade-right">
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-wide uppercase shrink-0">
+                ПОПУЛЯРНЫЕ <span class="text-orange-500">ПРОЕКТЫ</span>
+            </h2>
+            <div class="h-[1px] flex-1 bg-orange-200"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+            <div class="bg-white border border-orange-100 rounded-xl overflow-hidden shadow-xs hover:shadow-md transition duration-300" data-aos="zoom-in" data-aos-delay="100">
+                <img src="../Rectangle 88 (1).svg" alt="WIN-1" onerror="this.src='https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=80'" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-6">
+                        <h3 class="text-xl font-bold text-gray-900">WIN-1</h3>
+                        <span class="text-orange-500 font-bold text-lg">13 800 000 ₽</span>
+                    </div>
+                    <button onclick="openModal('WIN-1', '13 800 000 ₽', '139,0 м²', '5,1 сот.', '2', '5', 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=80')"
+                        class="border border-orange-400 text-gray-800 hover:bg-orange-500 hover:text-white font-medium py-2 px-6 rounded transition duration-200 text-sm cursor-pointer">
+                        Детали проекта
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-orange-100 rounded-xl overflow-hidden shadow-xs hover:shadow-md transition duration-300" data-aos="zoom-in" data-aos-delay="200">
+                <img src="../Rectangle 86 (1).svg" alt="WIN-6" onerror="this.src='https://images.unsplash.com/photo-1602941525421-8f8b81d3edbb?auto=format&fit=crop&w=800&q=80'" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-6">
+                        <h3 class="text-xl font-bold text-gray-900">WIN-6</h3>
+                        <span class="text-orange-500 font-bold text-lg">15 500 000 ₽</span>
+                    </div>
+                    <button onclick="openModal('WIN-6', '15 500 000 ₽', '155,0 м²', '6,0 сот.', '2', '6', 'https://images.unsplash.com/photo-1602941525421-8f8b81d3edbb?auto=format&fit=crop&w=800&q=80')"
+                        class="border border-orange-400 text-gray-800 hover:bg-orange-500 hover:text-white font-medium py-2 px-6 rounded transition duration-200 text-sm cursor-pointer">
+                        Детали проекта
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-white border border-orange-100 rounded-lg overflow-hidden shadow-xs hover:shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                <img src="../Rectangle 122 (6).svg" alt="Win-7" onerror="this.src='https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=600&q=80'" class="w-full h-52 object-cover">
+                <div class="p-5">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-lg font-bold text-gray-900">Win-7</h3>
+                        <span class="text-orange-500 font-bold">10 700 000 ₽</span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-5">
+                        <li><i class="fa-solid fa-house text-orange-400 w-5"></i> Площадь дома - 139,0 м2</li>
+                        <li><i class="fa-solid fa-chart-area text-orange-400 w-5"></i> Площадь участка - 5,1 sot.</li>
+                        <li><i class="fa-solid fa-file-contract text-orange-400 w-5"></i> Тип участка - ИЖС</li>
+                        <li><i class="fa-solid fa-layer-group text-orange-400 w-5"></i> Количество этажей - 2</li>
+                        <li><i class="fa-solid fa-bed text-orange-400 w-5"></i> Количество комнат - 5</li>
+                    </ul>
+                    <button onclick="openModal('Win-7', '13 800 000 ₽', '139,0 м²', '5,1 сот.', '2', '5', 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=600&q=80')"
+                        class="w-full border border-orange-400 text-gray-800 hover:bg-orange-500 hover:text-white font-medium py-2 rounded transition duration-200 text-sm cursor-pointer">
+                        Детали проекта
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-orange-100 rounded-lg overflow-hidden shadow-xs hover:shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                <img src="../Rectangle 122 (1).png" alt="Win-8" onerror="this.src='https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=600&q=80'" class="w-full h-52 object-cover">
+                <div class="p-5">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-lg font-bold text-gray-900">Win-8</h3>
+                        <span class="text-orange-500 font-bold">16 700 000 ₽</span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-5">
+                        <li><i class="fa-solid fa-house text-orange-400 w-5"></i> Площадь дома - 139,0 м2</li>
+                        <li><i class="fa-solid fa-chart-area text-orange-400 w-5"></i> Площадь участка - 5,1 sot.</li>
+                        <li><i class="fa-solid fa-file-contract text-orange-400 w-5"></i> Тип участка - ИЖС</li>
+                        <li><i class="fa-solid fa-layer-group text-orange-400 w-5"></i> Количество этажей - 2</li>
+                        <li><i class="fa-solid fa-bed text-orange-400 w-5"></i> Количество комнат - 5</li>
+                    </ul>
+                    <button onclick="openModal('Win-8', '13 800 000 ₽', '139,0 м²', '5,1 сот.', '2', '5', 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=600&q=80')"
+                        class="w-full border border-orange-400 text-gray-800 hover:bg-orange-500 hover:text-white font-medium py-2 rounded transition duration-200 text-sm cursor-pointer">
+                        Детали проекта
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-orange-100 rounded-lg overflow-hidden shadow-xs hover:shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                <img src="../Rectangle 122 (8).svg" alt="Win-9" onerror="this.src='https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=600&q=80'" class="w-full h-52 object-cover">
+                <div class="p-5">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-lg font-bold text-gray-900">Win-9</h3>
+                        <span class="text-orange-500 font-bold">13 600 000 ₽</span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-5">
+                        <li><i class="fa-solid fa-house text-orange-400 w-5"></i> Площадь дома - 139,0 м2</li>
+                        <li><i class="fa-solid fa-chart-area text-orange-400 w-5"></i> Площадь участка - 5,1 sot.</li>
+                        <li><i class="fa-solid fa-file-contract text-orange-400 w-5"></i> Тип участка - ИЖС</li>
+                        <li><i class="fa-solid fa-layer-group text-orange-400 w-5"></i> Количество этажей - 2</li>
+                        <li><i class="fa-solid fa-bed text-orange-400 w-5"></i> Количество комнат - 5</li>
+                    </ul>
+                    <button onclick="openModal('Win-9', '13 800 000 ₽', '139,0 м²', '5,1 сот.', '2', '5', 'https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=600&q=80'"
+                        class="w-full border border-orange-400 text-gray-800 hover:bg-orange-500 hover:text-white font-medium py-2 rounded transition duration-200 text-sm cursor-pointer">
+                        Детали проекта
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-orange-100 rounded-lg overflow-hidden shadow-xs hover:shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                <img src="../Rectangle 122 (1).png" alt="Win-10" onerror="this.src='https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80'" class="w-full h-52 object-cover">
+                <div class="p-5">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-lg font-bold text-gray-900">Win-10</h3>
+                        <span class="text-orange-500 font-bold">12 900 000 ₽</span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-5">
+                        <li><i class="fa-solid fa-house text-orange-400 w-5"></i> Площадь дома - 139,0 м2</li>
+                        <li><i class="fa-solid fa-chart-area text-orange-400 w-5"></i> Площадь участка - 5,1 sot.</li>
+                        <li><i class="fa-solid fa-file-contract text-orange-400 w-5"></i> Тип участка - ИЖС</li>
+                        <li><i class="fa-solid fa-layer-group text-orange-400 w-5"></i> Количество этажей - 2</li>
+                        <li><i class="fa-solid fa-bed text-orange-400 w-5"></i> Количество комнат - 5</li>
+                    </ul>
+                    <button onclick="openModal('Win-10', '13 800 000 ₽', '139,0 м²', '5,1 сот.', '2', '5', 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80'"
+                        class="w-full border border-orange-400 text-gray-800 hover:bg-orange-500 hover:text-white font-medium py-2 rounded transition duration-200 text-sm cursor-pointer">
+                        Детали проекта
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-orange-100 rounded-lg overflow-hidden shadow-xs hover:shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                <img src="../Rectangle 122 (2).svg" alt="Win-11" onerror="this.src='https://images.unsplash.com/photo-1480074568708-e7b720bb3f09?auto=format&fit=crop&w=600&q=80'" class="w-full h-52 object-cover">
+                <div class="p-5">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-lg font-bold text-gray-900">Win-11</h3>
+                        <span class="text-orange-500 font-bold">15 400 000 ₽</span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-5">
+                        <li><i class="fa-solid fa-house text-orange-400 w-5"></i> Площадь дома - 139,0 м2</li>
+                        <li><i class="fa-solid fa-chart-area text-orange-400 w-5"></i> Площадь участка - 5,1 sot.</li>
+                        <li><i class="fa-solid fa-file-contract text-orange-400 w-5"></i> Тип участка - ИЖС</li>
+                        <li><i class="fa-solid fa-layer-group text-orange-400 w-5"></i> Количество этажей - 2</li>
+                        <li><i class="fa-solid fa-bed text-orange-400 w-5"></i> Количество комнат - 5</li>
+                    </ul>
+                    <button onclick="openModal('Win-11', '13 800 000 ₽', '139,0 м²', '5,1 сот.', '2', '5', 'https://images.unsplash.com/photo-1480074568708-e7b720bb3f09?auto=format&fit=crop&w=600&q=80'"
+                        class="w-full border border-orange-400 text-gray-800 hover:bg-orange-500 hover:text-white font-medium py-2 rounded transition duration-200 text-sm cursor-pointer">
+                        Детали проекта
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-orange-100 rounded-lg overflow-hidden shadow-xs hover:shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                <img src="../Rectangle 122 (11).svg" alt="Win-12" onerror="this.src='https://images.unsplash.com/photo-1513584684374-8bab748fbf90?auto=format&fit=crop&w=600&q=80'" class="w-full h-52 object-cover">
+                <div class="p-5">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-lg font-bold text-gray-900">Win-12</h3>
+                        <span class="text-orange-500 font-bold">11 900 000 ₽</span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-5">
+                        <li><i class="fa-solid fa-house text-orange-400 w-5"></i> Площадь дома - 139,0 м2</li>
+                        <li><i class="fa-solid fa-chart-area text-orange-400 w-5"></i> Площадь участка - 5,1 sot.</li>
+                        <li><i class="fa-solid fa-file-contract text-orange-400 w-5"></i> Тип участка - ИЖС</li>
+                        <li><i class="fa-solid fa-layer-group text-orange-400 w-5"></i> Количество этажей - 2</li>
+                        <li><i class="fa-solid fa-bed text-orange-400 w-5"></i> Количество комнат - 5</li>
+                    </ul>
+                    <button onclick="openModal('Win-12', '13 800 000 ₽', '139,0 м²', '5,1 сот.', '2', '5', 'https://images.unsplash.com/photo-1513584684374-8bab748fbf90?auto=format&fit=crop&w=600&q=80'"
+                        class="w-full border border-orange-400 text-gray-800 hover:bg-orange-500 hover:text-white font-medium py-2 rounded transition duration-200 text-sm cursor-pointer">
+                        Детали проекта
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <header class="relative bg-neutral-900 text-white py-20 px-6 text-center bg-cover bg-center mt-12 overflow-hidden" 
+            style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200&q=80');" data-aos="fade-down" data-aos-duration="1000">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-2xl md:text-4xl font-bold tracking-wide uppercase leading-tight">
+                СПЕШИТЕ ЗАБРОНИРОВАТЬ ДОМ <br> В КОТТЕДЖНОМ ПОСЁЛКЕ <span class="text-amber-500">ИЗУМРУДНЫЙ VILLAGE</span>
+            </h1>
+            <p class="mt-4 text-lg text-gray-300">Количество свободных участков: <span class="font-bold text-white bg-amber-500/20 px-2 py-1 rounded">12</span></p>
+            
+            <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+                <button onclick="openCallModal('modal-callback')" class="bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-6 rounded-xl transition duration-300 cursor-pointer">
+                    СВЯЗАТЬСЯ С МЕНЕДЖЕРОМ
+                </button>
+                <button onclick="openCallModal('modal-request')" class="bg-gray-400 hover:bg-gray-500 text-neutral-900 font-bold py-3 px-6 rounded-xl transition duration-300 cursor-pointer">
+                    ОСТАВИТЬ ЗАЯВКУ
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="max-w-6xl mx-auto py-16 px-6">
+        <h2 class="text-2xl font-bold text-neutral-800 border-b border-amber-500/30 pb-2 mb-10 inline-block" data-aos="fade-right">
+            ОФИС ПРОДАЖ
+        </h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div class="bg-white p-8 rounded-xl shadow-md border border-gray-100" data-aos="fade-up-right" data-aos-delay="200">
+                <h3 class="text-xl font-bold text-neutral-900 mb-2">Центральный офис</h3>
+                <p class="text-gray-500 mb-6 text-sm">Вы можете обратиться к нашим менеджерам по любому вопросу</p>
+                
+                <ul class="space-y-4 text-neutral-700 mb-8">
+                    <li class="flex items-center gap-3">📍 <span class="font-medium">г. Казань, ул. Яркая 31 Б</span></li>
+                    <li class="flex items-center gap-3">🕒 <span>Пн-Сб: с 9:00 до 18:00</span></li>
+                    <li class="flex items-center gap-3">📞 <span class="font-semibold text-amber-600">+7 (962) 555-25-25</span></li>
+                </ul>
+                
+                <button onclick="openCallModal('modal-callback')" class="w-full sm:w-auto bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-6 rounded-xl transition duration-300 cursor-pointer">
+                    Проложить маршрут
+                </button>
+            </div>
+
+            <div class="bg-gray-200 h-80 rounded-xl flex items-center justify-center text-gray-500 shadow-inner overflow-hidden" data-aos="fade-up-left" data-aos-delay="400">
+                <iframe class="w-full h-full border-0" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2244.4323145610257!2d49.1224!3d55.7908!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTXCsDQ3JzI2LjkiTiA0OcKwMDcnMjAuNiJF!5e0!3m2!1sru!2sru!4v1625000000000!5m2!1sru!2sru" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-neutral-900 text-gray-400 py-12 px-6 text-center border-t border-neutral-800" data-aos="fade-up">
+        <p class="text-sm">© 2026 WINDOM. Все права защищены.</p>
+    </footer>
+
+    <div id="modalOverlay"
+        class="fixed inset-0 bg-black/60 z-[100] flex items-center justify-center invisible opacity-0 transition-all duration-300 backdrop-blur-xs">
+
+        <div id="modalBox"
+            class="bg-white w-full max-w-3xl mx-4 rounded-2xl shadow-2xl relative transform scale-95 transition-all duration-300 overflow-hidden">
+
+            <button onclick="closeModal()"
+                class="absolute top-4 right-4 text-gray-400 hover:text-orange-500 text-2xl z-10 transition cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 p-4 bg-gray-50 flex flex-col justify-between">
+                    <div class="relative group">
+                        <img id="modalImg" src="" alt="Project Detail" class="w-full h-64 md:h-72 object-cover rounded-xl shadow-xs">
+                    </div>
+                    <div class="flex gap-2 mt-3 overflow-x-auto pb-1 max-w-full">
+                        <img id="thumb1" src="" onclick="document.getElementById('modalImg').src=this.src" class="w-14 h-11 shrink-0 object-cover rounded border border-orange-500 opacity-100 cursor-pointer">
+                        <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=150&q=80" onclick="document.getElementById('modalImg').src=this.src" class="w-14 h-11 shrink-0 object-cover rounded opacity-60 hover:opacity-100 cursor-pointer">
+                        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=150&q=80" onclick="document.getElementById('modalImg').src=this.src" class="w-14 h-11 shrink-0 object-cover rounded opacity-60 hover:opacity-100 cursor-pointer">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=150&q=80" onclick="document.getElementById('modalImg').src=this.src" class="w-14 h-11 shrink-0 object-cover rounded opacity-60 hover:opacity-100 cursor-pointer">
+                    </div>
+                </div>
+
+                <div class="p-6 md:w-1/2 flex flex-col justify-between">
+                    <div>
+                        <h2 id="modalName" class="text-xl font-black text-gray-900 tracking-tight">---</h2>
+                        <div class="flex items-center gap-2 mt-2">
+                            <span class="text-sm text-gray-500">Цена:</span>
+                            <p id="modalPrice" class="text-lg font-bold text-orange-500">---</p>
+                        </div>
+
+                        <div class="mt-4 space-y-2.5 text-sm text-gray-700 border-t border-gray-100 pt-4">
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-house text-orange-400 w-5"></i> <span>Площадь дома: <strong id="mArea">---</strong></span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-chart-area text-orange-400 w-5"></i> <span>Площадь участка: <strong id="mPlot">---</strong></span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-file-contract text-orange-400 w-5"></i> <span>Тип участка: <strong>ИЖС</strong></span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-layer-group text-orange-400 w-5"></i> <span>Количество этажей: <strong id="mFloors">---</strong></span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-bed text-orange-400 w-5"></i> <span>Количество комнат: <strong id="mRooms">---</strong></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button onclick="closeModal(); openCallModal('modal-request')" class="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 rounded-xl mt-6 transition shadow-lg shadow-orange-500/30 cursor-pointer text-center text-sm uppercase">
+                        Получить консультацию
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-callback" class="modal-overlay fixed inset-0 bg-black/60 flex items-center justify-center z-[110] opacity-0 pointer-events-none transition-opacity duration-300">
+        <div class="modal-window bg-white p-8 rounded-xl w-full max-w-md relative shadow-2xl transform -translate-y-10 transition-transform duration-300">
+            <button onclick="closeCallModals()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 text-2xl font-bold cursor-pointer">×</button>
+            <h3 class="text-xl font-bold text-neutral-900 mb-4">Связаться с менеджером</h3>
+            <form class="space-y-4" onsubmit="event.preventDefault(); alert('Заявка отправлена!'); closeCallModals();">
+                <input type="text" placeholder="Ваше имя" class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:border-orange-500" required>
+                <input type="tel" placeholder="Ваш телефон" class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:border-orange-500" required>
+                <button type="submit" class="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 rounded-lg transition cursor-pointer">Отправить запрос</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="modal-request" class="modal-overlay fixed inset-0 bg-black/60 flex items-center justify-center z-[110] opacity-0 pointer-events-none transition-opacity duration-300">
+        <div class="modal-window bg-white p-8 rounded-xl w-full max-w-md relative shadow-2xl transform -translate-y-10 transition-transform duration-300">
+            <button onclick="closeCallModals()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 text-2xl font-bold cursor-pointer">×</button>
+            <h3 class="text-xl font-bold text-neutral-900 mb-2">Оставить заявку</h3>
+            <p class="text-gray-500 text-sm mb-4">Заполните форму, и мы свяжемся с вами в ближайшее время.</p>
+            <form class="space-y-4" onsubmit="event.preventDefault(); alert('Заявка принята!'); closeCallModals();">
+                <input type="text" placeholder="Ваше имя" class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:border-orange-500" required>
+                <input type="email" placeholder="Ваш Email" class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:border-orange-500" required>
+                <input type="tel" placeholder="Ваш телефон" class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:border-orange-500" required>
+                <button type="submit" class="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 rounded-lg transition cursor-pointer">Оставить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+
+        // Mobil menyu ochilish/yopilish logikasi (Sariq rangli interfeys uchun)
+        const menuToggle = document.getElementById('menu-toggle');
+        const navbarDefault = document.getElementById('navbar-default');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuToggle.addEventListener('click', () => {
+            navbarDefault.classList.toggle('hidden');
+            // Tugma ichidagi ikonkani o'zgartirish (bars <-> xmark)
+            if (navbarDefault.classList.contains('hidden')) {
+                menuIcon.className = 'fa-solid fa-bars text-xl';
+            } else {
+                menuIcon.className = 'fa-solid fa-xmark text-xl';
+            }
+        });
+
+        function openModal(title, price, area, plot, floors, rooms, imgSrc) {
+            const overlay = document.getElementById('modalOverlay');
+            const box = document.getElementById('modalBox');
+
+            document.getElementById('modalName').innerText = title;
+            document.getElementById('modalPrice').innerText = price;
+            document.getElementById('mArea').innerText = area;
+            document.getElementById('mPlot').innerText = plot;
+            document.getElementById('mFloors').innerText = floors;
+            document.getElementById('mRooms').innerText = rooms;
+            
+            const mainImg = document.getElementById('modalImg');
+            mainImg.src = imgSrc;
+            document.getElementById('thumb1').src = imgSrc;
+
+            overlay.classList.remove('invisible', 'opacity-0');
+            box.classList.remove('scale-95');
+            box.classList.add('scale-100');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const overlay = document.getElementById('modalOverlay');
+            const box = document.getElementById('modalBox');
+
+            overlay.classList.add('invisible', 'opacity-0');
+            box.classList.remove('scale-100');
+            box.classList.add('scale-95');
+            document.body.style.overflow = '';
+        }
+
+        function openCallModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+            modal.querySelector('.modal-window').classList.remove('-translate-y-10');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeCallModals() {
+            const overlays = document.querySelectorAll('.modal-overlay');
+            overlays.forEach(overlay => {
+                overlay.classList.add('opacity-0', 'pointer-events-none');
+                overlay.querySelector('.modal-window').classList.add('-translate-y-10');
+            });
+            document.body.style.overflow = '';
+        }
+
+        window.onclick = function (event) {
+            const overlay = document.getElementById('modalOverlay');
+            if (event.target === overlay) {
+                closeModal();
+            }
+            if (event.target.classList.contains('modal-overlay')) {
+                closeCallModals();
+            }
+        }
+    </script>
+</body>
+
+</html>

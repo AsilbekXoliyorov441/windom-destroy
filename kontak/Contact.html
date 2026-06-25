@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - WINDOM</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50/50 font-sans text-gray-800">
+
+    <nav class="bg-white fixed w-full z-20 top-0 start-0 border-b border-gray-100 shadow-xs">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4 text-[orange]">
+            <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+                <img src="/imges/windom logo 4.png" class="h-70px" alt="Flowbite Logo" />
+                <span class="self-center text-xl text-[orange] text-heading font-semibold whitespace-nowrap">WIN</span>
+            </a>
+            
+            <button id="menu-toggle" type="button"
+                class="inline-flex items-center justify-center p-2.5 w-11 h-11 text-gray-800 rounded-lg border-2 border-gray-800 md:hidden hover:bg-gray-50 focus:outline-none transition-all cursor-pointer">
+                <span class="sr-only">Open main menu</span>
+                <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+            </button>
+
+            <div class="hidden w-full md:block md:w-auto transition-all duration-300" id="navbar-default">
+                <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-gray-100 rounded bg-gray-50 md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-white">
+                    <li><a href="../index.html" class="block py-2 px-3 text-[orange] bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">Home</a></li>
+                    <li><a href="../all house/allhouses.html" class="block py-2 px-3 text-heading rounded hover:bg-gray-50 md:hover:bg-transparent md:border-0 md:hover:text-[orange] md:p-0">All Houses</a></li>
+                    <li><a href="../group/groups.html" class="block py-2 px-3 text-heading rounded hover:bg-gray-50 md:hover:bg-transparent md:border-0 md:hover:text-[orange] md:p-0">Groups</a></li>
+                    <li><a href="../news/News.html" class="block py-2 px-3 text-heading rounded hover:bg-gray-50 md:hover:bg-transparent md:border-0 md:hover:text-[orange] md:p-0">News</a></li>
+                    <li><a href="./Contact.html" class="block py-2 px-3 text-heading rounded hover:bg-gray-50 md:hover:bg-transparent md:border-0 md:hover:text-[orange] md:p-0">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="h-24"></div>
+
+    <section id="contact-info" class="py-12 bg-gray-50/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <div class="bg-white p-6 rounded shadow-xs border border-gray-100 flex items-start space-x-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center text-orange-500 shrink-0">
+                        <i class="fa-solid fa-phone text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-bold text-gray-900 uppercase tracking-wide">Телефоны</h3>
+                        <p class="text-xs text-gray-500 mt-2">Отдел продаж:</p>
+                        <a href="tel:+79625552525" class="text-sm font-bold text-gray-800 hover:text-orange-500 transition block mt-0.5">+7 (962) 555-25-25</a>
+                        <p class="text-xs text-gray-500 mt-2">Администрация:</p>
+                        <a href="tel:+79625552526" class="text-sm font-medium text-gray-700 hover:text-orange-500 transition block mt-0.5">+7 (962) 555-25-26</a>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded shadow-xs border border-gray-100 flex items-start space-x-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center text-orange-500 shrink-0">
+                        <i class="fa-solid fa-location-dot text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-bold text-gray-900 uppercase tracking-wide">Наш офис</h3>
+                        <p class="text-sm text-gray-800 font-medium mt-3 leading-relaxed">
+                            Республика Татарстан, г. Казань,<br>
+                            ул. Яркая, дом 31 Б
+                        </p>
+                        <p class="text-xs text-gray-400 mt-2 leading-relaxed">
+                            Вход со стороны главной дороги, 2 этаж, офис 204.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded shadow-xs border border-gray-100 flex items-start space-x-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center text-orange-500 shrink-0">
+                        <i class="fa-solid fa-clock text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-bold text-gray-900 uppercase tracking-wide">Режим работы</h3>
+                        <p class="text-xs text-gray-500 mt-3">Будние дни:</p>
+                        <p class="text-sm font-bold text-gray-800 mt-0.5">09:00 &mdash; 19:00</p>
+                        <p class="text-xs text-gray-500 mt-2">Суббота и воскресенье:</p>
+                        <p class="text-sm font-medium text-gray-700 mt-0.5">10:00 &mdash; 16:00 <span class="text-xs text-orange-500 font-normal">(по записи)</span></p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="map-section" class="py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white border border-gray-100 p-3 rounded shadow-xs" data-aos="zoom-in">
+                <div class="w-full h-[450px] rounded overflow-hidden bg-gray-100 relative">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2243.61633519391!2d49.19163257723924!3d55.78255909033333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x415ead197905d6cb%3A0x9db255fb3367876a!2z0K_RgNC60LDRjyDRg9C7LiwgMzEsINCa0LDRt9Cw0L3RjCwg0KDQtdGB0L8uINCi0LDRgtCw0YDRgdGC0LDQvSwgNDIwMDgx!5e0!3m2!1sru!2sru!4v1711820000000!5m2!1sru!2sru" 
+                        class="absolute inset-0 w-full h-full border-0"
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer data-aos="fade-up" class="bg-zinc-900 text-gray-400 py-12 border-t border-zinc-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 mb-10">
+                
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase border-b border-orange-500/30 pb-1.5 mb-4 inline-block tracking-wider">О компании</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="#" class="hover:text-white transition">Главная</a></li>
+                        <li><a href="#" class="hover:text-white transition">Наша команда</a></li>
+                        <li><a href="#" class="hover:text-white transition">СМИ о нас</a></li>
+                        <li><a href="#" class="hover:text-white transition">Отзывы</a></li>
+                        <li><a href="#" class="hover:text-white transition">Новости</a></li>
+                        <li><a href="#" class="hover:text-white transition">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase border-b border-orange-500/30 pb-1.5 mb-4 inline-block tracking-wider">Проекты</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="#" class="hover:text-white transition">Изумрудный Village</a></li>
+                        <li><a href="#" class="hover:text-white transition">Зимняя горка</a></li>
+                        <li><a href="#" class="hover:text-white transition">Константиновка</a></li>
+                        <li><a href="#" class="hover:text-white transition">Усады Village</a></li>
+                        <li><a href="#" class="hover:text-white transition">IQ-CLUB</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase border-b border-orange-500/30 pb-1.5 mb-4 inline-block tracking-wider">Ипотека</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="#" class="hover:text-white transition">Ипотечные кредиты</a></li>
+                        <li><a href="#" class="hover:text-white transition">Для семей с детьми</a></li>
+                        <li><a href="#" class="hover:text-white transition">Военная ипотека</a></li>
+                        <li><a href="#" class="hover:text-white transition">Господдержка 2026</a></li>
+                    </ul>
+                </div>
+                
+                <div class="flex flex-col justify-between items-start md:items-end">
+                    <div class="text-left md:text-right">
+                        <span class="text-2xl font-black text-white tracking-wider">WIN<span class="text-orange-500">DOM</span></span>
+                        <p class="text-[10px] text-zinc-500 mt-1">Дома для счастливой жизни</p>
+                    </div>
+                    
+                    <div class="flex space-x-2 mt-6 md:mt-0">
+                        <span class="w-7 h-7 bg-zinc-800 hover:bg-orange-500 border border-zinc-700/60 text-white rounded flex items-center justify-center text-xs cursor-pointer transition">YT</span>
+                        <span class="w-7 h-7 bg-zinc-800 hover:bg-orange-500 border border-zinc-700/60 text-white rounded flex items-center justify-center text-xs cursor-pointer transition">VK</span>
+                        <span class="w-7 h-7 bg-zinc-800 hover:bg-orange-500 border border-zinc-700/60 text-white rounded flex items-center justify-center text-xs cursor-pointer transition">LN</span>
+                        <span class="w-7 h-7 bg-zinc-800 hover:bg-orange-500 border border-zinc-700/60 text-white rounded flex items-center justify-center text-xs cursor-pointer transition">WA</span>
+                    </div>
+                </div>
+                
+            </div>
+            
+            <div class="border-t border-zinc-800/80 pt-5 flex flex-col sm:flex-row items-center justify-between text-[10px] text-zinc-500 gap-2">
+                <a href="#" class="hover:underline">Политика конфиденциальности</a>
+                <div class="border border-zinc-800 px-3 py-1 rounded text-zinc-400 text-[9px] uppercase tracking-wide">
+                    информационная
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 60
+        });
+
+        // Логика переключения мобильного меню
+        const menuToggle = document.getElementById('menu-toggle');
+        const navbarDefault = document.getElementById('navbar-default');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuToggle.addEventListener('click', () => {
+            navbarDefault.classList.toggle('hidden');
+            if (navbarDefault.classList.contains('hidden')) {
+                menuIcon.className = 'fa-solid fa-bars text-xl';
+            } else {
+                menuIcon.className = 'fa-solid fa-xmark text-xl';
+            }
+        });
+    </script>
+</body>
+</html>

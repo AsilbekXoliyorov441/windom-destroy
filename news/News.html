@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости - WINDOM</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50/50 font-sans text-gray-800">
+
+    <nav class="bg-white fixed w-full z-20 top-0 start-0 border-b border-gray-100 shadow-xs">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4 text-[orange]">
+            <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+                <img src="/imges/windom logo 4.png" class="h-70px" alt="Flowbite Logo" />
+                <span class="self-center text-xl text-[orange] text-heading font-semibold whitespace-nowrap">WIN</span>
+            </a>
+            
+            <button id="menu-toggle" type="button"
+                class="inline-flex items-center justify-center p-2.5 w-11 h-11 text-gray-800 rounded-lg border-2 border-gray-800 md:hidden hover:bg-gray-50 focus:outline-none transition-all cursor-pointer">
+                <span class="sr-only">Open main menu</span>
+                <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+            </button>
+
+            <div class="hidden w-full md:block md:w-auto transition-all duration-300" id="navbar-default">
+                <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-gray-100 rounded bg-gray-50 md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-white">
+                    <li><a href="../index.html" class="block py-2 px-3 text-[orange] bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">Home</a></li>
+                    <li><a href="../all house/allhouses.html" class="block py-2 px-3 text-heading rounded hover:bg-gray-50 md:hover:bg-transparent md:border-0 md:hover:text-[orange] md:p-0">All Houses</a></li>
+                    <li><a href="../group/groups.html" class="block py-2 px-3 text-heading rounded hover:bg-gray-50 md:hover:bg-transparent md:border-0 md:hover:text-[orange] md:p-0">Groups</a></li>
+                    <li><a href="./News.html" class="block py-2 px-3 text-heading rounded hover:bg-gray-50 md:hover:bg-transparent md:border-0 md:hover:text-[orange] md:p-0">News</a></li>
+                    <li><a href="../kontak/Contact.html" class="block py-2 px-3 text-heading rounded hover:bg-gray-50 md:hover:bg-transparent md:border-0 md:hover:text-[orange] md:p-0">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="h-24"></div>
+
+    <div id="headerCallModal" style="display: none;" class="fixed inset-0 bg-black/60 items-center justify-center z-50 p-4">
+        <div class="bg-white rounded p-6 max-w-sm w-full relative shadow-2xl">
+            <button onclick="document.getElementById('headerCallModal').style.display='none'" 
+                    class="absolute top-2 right-4 text-gray-400 hover:text-black text-2xl font-bold cursor-pointer">
+                &times;
+            </button>
+            <h3 class="text-lg font-bold text-center text-gray-900 mb-1">Заказать звонок</h3>
+            <p class="text-xs text-gray-400 text-center mb-4">Оставьте контакты и мы вам перезвоним</p>
+            <form onsubmit="event.preventDefault(); document.getElementById('headerCallModal').style.display='none'; this.reset();" class="space-y-3">
+                <div>
+                    <input type="text" placeholder="Ваше имя" required 
+                           class="w-full border border-gray-200 p-2.5 rounded text-sm outline-none focus:border-orange-400 bg-white text-gray-800">
+                </div>
+                <div>
+                    <input type="tel" placeholder="Номер телефона" required 
+                           class="w-full border border-gray-200 p-2.5 rounded text-sm outline-none focus:border-orange-400 bg-white text-gray-800">
+                </div>
+                <button type="submit" class="w-full bg-orange-400 hover:bg-orange-500 text-white font-bold py-2.5 rounded text-sm uppercase tracking-wider cursor-pointer transition">
+                    Перезвоните мне
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <section id="news" class="py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between border-b border-gray-100 pb-6 mb-8" data-aos="fade-down">
+                <div>
+                    <h1 class="text-3xl font-black text-gray-900 uppercase tracking-wide">Новости</h1>
+                    <p class="text-gray-400 text-xs mt-1">Главная &mdash; Новости компании WINDOM</p>
+                </div>
+         
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                
+                <div class="bg-white border border-orange-100 rounded-md overflow-hidden shadow-xs hover:shadow-md hover:border-orange-300 transition-all duration-300 flex flex-col" data-aos="fade-up" data-aos-delay="50">
+                    <div class="h-48 relative overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Таунхаус">
+                        <span class="absolute top-3 left-3 bg-white/95 text-gray-700 text-[10px] font-bold px-2 py-1 rounded shadow-xs flex items-center gap-1">
+                            <i class="fa-regular fa-calendar text-orange-500"></i> 01.06.2026
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-base font-bold text-gray-900 line-clamp-2 hover:text-orange-500 transition duration-200 leading-snug cursor-pointer">
+                                10 причин, почему вам нужно поменять квартиру на таунхаус
+                            </h3>
+                            <p class="text-xs text-gray-500 mt-2.5 leading-relaxed line-clamp-3">
+                                По данным Всероссийского центра изучения общественного мнения — 68% горожан хотели бы переехать в частный дом.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-gray-50 mt-4 flex justify-between items-center">
+                            <span class="text-xs font-bold text-orange-500 uppercase tracking-wider hover:text-orange-600 cursor-pointer transition flex items-center gap-1 group">
+                                Читать далее <i class="fa-solid fa-arrow-right text-[10px] transform group-hover:translate-x-1 transition-transform"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-orange-100 rounded-md overflow-hidden shadow-xs hover:shadow-md hover:border-orange-300 transition-all duration-300 flex flex-col" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-48 relative overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Интерьер">
+                        <span class="absolute top-3 left-3 bg-white/95 text-gray-700 text-[10px] font-bold px-2 py-1 rounded shadow-xs flex items-center gap-1">
+                            <i class="fa-regular fa-calendar text-orange-500"></i> 01.06.2026
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-base font-bold text-gray-900 line-clamp-2 hover:text-orange-500 transition duration-200 leading-snug cursor-pointer">
+                                10 причин, почему вам нужно поменять квартиру на таунхаус
+                            </h3>
+                            <p class="text-xs text-gray-500 mt-2.5 leading-relaxed line-clamp-3">
+                                По данным Всероссийского центра изучения общественного мнения — 68% горожан хотели бы переехать в частный дом.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-gray-50 mt-4 flex justify-between items-center">
+                            <span class="text-xs font-bold text-orange-500 uppercase tracking-wider hover:text-orange-600 cursor-pointer transition flex items-center gap-1 group">
+                                Читать далее <i class="fa-solid fa-arrow-right text-[10px] transform group-hover:translate-x-1 transition-transform"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-orange-100 rounded-md overflow-hidden shadow-xs hover:shadow-md hover:border-orange-300 transition-all duration-300 flex flex-col" data-aos="fade-up" data-aos-delay="150">
+                    <div class="h-48 relative overflow-hidden group">
+                        <img src="../image copy.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Спорт">
+                        <span class="absolute top-3 left-3 bg-white/95 text-gray-700 text-[10px] font-bold px-2 py-1 rounded shadow-xs flex items-center gap-1">
+                            <i class="fa-regular fa-calendar text-orange-500"></i> 01.06.2026
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-base font-bold text-gray-900 line-clamp-2 hover:text-orange-500 transition duration-200 leading-snug cursor-pointer">
+                                10 причин, почему вам нужно поменять квартиру на таунхаус
+                            </h3>
+                            <p class="text-xs text-gray-500 mt-2.5 leading-relaxed line-clamp-3">
+                                По данным Всероссийского center изучения общественного мнения — 68% горожан хотели бы переехать в частный дом.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-gray-50 mt-4 flex justify-between items-center">
+                            <span class="text-xs font-bold text-orange-500 uppercase tracking-wider hover:text-orange-600 cursor-pointer transition flex items-center gap-1 group">
+                                Читать далее <i class="fa-solid fa-arrow-right text-[10px] transform group-hover:translate-x-1 transition-transform"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-orange-100 rounded-md overflow-hidden shadow-xs hover:shadow-md hover:border-orange-300 transition-all duration-300 flex flex-col" data-aos="fade-up" data-aos-delay="50">
+                    <div class="h-48 relative overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Дом архитектура">
+                        <span class="absolute top-3 left-3 bg-white/95 text-gray-700 text-[10px] font-bold px-2 py-1 rounded shadow-xs flex items-center gap-1">
+                            <i class="fa-regular fa-calendar text-orange-500"></i> 01.06.2026
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-base font-bold text-gray-900 line-clamp-2 hover:text-orange-500 transition duration-200 leading-snug cursor-pointer">
+                                10 причин, почему вам нужно поменять квартиру на таунхаус
+                            </h3>
+                            <p class="text-xs text-gray-500 mt-2.5 leading-relaxed line-clamp-3">
+                                По данным Всероссийского центра изучения общественного мнения — 68% горожан хотели бы переехать в частный дом.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-gray-50 mt-4 flex justify-between items-center">
+                            <span class="text-xs font-bold text-orange-500 uppercase tracking-wider hover:text-orange-600 cursor-pointer transition flex items-center gap-1 group">
+                                Читать далее <i class="fa-solid fa-arrow-right text-[10px] transform group-hover:translate-x-1 transition-transform"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-orange-100 rounded-md overflow-hidden shadow-xs hover:shadow-md hover:border-orange-300 transition-all duration-300 flex flex-col" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-48 relative overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Дом">
+                        <span class="absolute top-3 left-3 bg-white/95 text-gray-700 text-[10px] font-bold px-2 py-1 rounded shadow-xs flex items-center gap-1">
+                            <i class="fa-regular fa-calendar text-orange-500"></i> 01.06.2026
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-base font-bold text-gray-900 line-clamp-2 hover:text-orange-500 transition duration-200 leading-snug cursor-pointer">
+                                10 причин, почему вам нужно поменять квартиру на таунхаус
+                            </h3>
+                            <p class="text-xs text-gray-500 mt-2.5 leading-relaxed line-clamp-3">
+                                По данным Всероссийского центра изучения общественного мнения — 68% горожан хотели бы переехать в частный дом.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-gray-50 mt-4 flex justify-between items-center">
+                            <span class="text-xs font-bold text-orange-500 uppercase tracking-wider hover:text-orange-600 cursor-pointer transition flex items-center gap-1 group">
+                                Читать далее <i class="fa-solid fa-arrow-right text-[10px] transform group-hover:translate-x-1 transition-transform"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-orange-100 rounded-md overflow-hidden shadow-xs hover:shadow-md hover:border-orange-300 transition-all duration-300 flex flex-col" data-aos="fade-up" data-aos-delay="150">
+                    <div class="h-48 relative overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Гостиная">
+                        <span class="absolute top-3 left-3 bg-white/95 text-gray-700 text-[10px] font-bold px-2 py-1 rounded shadow-xs flex items-center gap-1">
+                            <i class="fa-regular fa-calendar text-orange-500"></i> 01.06.2026
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-base font-bold text-gray-900 line-clamp-2 hover:text-orange-500 transition duration-200 leading-snug cursor-pointer">
+                                10 причин, почему вам нужно поменять квартиру на таунхаус
+                            </h3>
+                            <p class="text-xs text-gray-500 mt-2.5 leading-relaxed line-clamp-3">
+                                По данным Всероссийского центра изучения общественного мнения — 68% горожан хотели бы переехать в частный дом.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-gray-50 mt-4 flex justify-between items-center">
+                            <span class="text-xs font-bold text-orange-500 uppercase tracking-wider hover:text-orange-600 cursor-pointer transition flex items-center gap-1 group">
+                                Читать далее <i class="fa-solid fa-arrow-right text-[10px] transform group-hover:translate-x-1 transition-transform"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <footer data-aos="fade-up" class="bg-zinc-900 text-gray-400 py-12 border-t border-zinc-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 mb-10">
+                
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase border-b border-orange-500/30 pb-1.5 mb-4 inline-block tracking-wider">О компании</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="#" class="hover:text-white transition">Главная</a></li>
+                        <li><a href="#" class="hover:text-white transition">Наша команда</a></li>
+                        <li><a href="#" class="hover:text-white transition">СМИ о нас</a></li>
+                        <li><a href="#" class="hover:text-white transition">Отзывы</a></li>
+                        <li><a href="#" class="hover:text-white transition">Новости</a></li>
+                        <li><a href="#" class="hover:text-white transition">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase border-b border-orange-500/30 pb-1.5 mb-4 inline-block tracking-wider">Проекты</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="#" class="hover:text-white transition">Изумрудный Village</a></li>
+                        <li><a href="#" class="hover:text-white transition">Зимняя горка</a></li>
+                        <li><a href="#" class="hover:text-white transition">Константиновка</a></li>
+                        <li><a href="#" class="hover:text-white transition">Усады Village</a></li>
+                        <li><a href="#" class="hover:text-white transition">IQ-CLUB</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase border-b border-orange-500/30 pb-1.5 mb-4 inline-block tracking-wider">Ипотека</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="#" class="hover:text-white transition">Ипотечные кредиты</a></li>
+                        <li><a href="#" class="hover:text-white transition">Для семей с детьми</a></li>
+                        <li><a href="#" class="hover:text-white transition">Военная ипотека</a></li>
+                        <li><a href="#" class="hover:text-white transition">Господдержка 2026</a></li>
+                    </ul>
+                </div>
+                
+                <div class="flex flex-col justify-between items-start md:items-end">
+                    <div class="text-left md:text-right">
+                        <span class="text-2xl font-black text-white tracking-wider">WIN<span class="text-orange-500">DOM</span></span>
+                        <p class="text-[10px] text-zinc-500 mt-1">Дома для счастливой жизни</p>
+                    </div>
+                    
+                    <div class="flex space-x-2 mt-6 md:mt-0">
+                        <span class="w-7 h-7 bg-zinc-800 hover:bg-orange-500 border border-zinc-700/60 text-white rounded flex items-center justify-center text-xs cursor-pointer transition">YT</span>
+                        <span class="w-7 h-7 bg-zinc-800 hover:bg-orange-500 border border-zinc-700/60 text-white rounded flex items-center justify-center text-xs cursor-pointer transition">VK</span>
+                        <span class="w-7 h-7 bg-zinc-800 hover:bg-orange-500 border border-zinc-700/60 text-white rounded flex items-center justify-center text-xs cursor-pointer transition">LN</span>
+                        <span class="w-7 h-7 bg-zinc-800 hover:bg-orange-500 border border-zinc-700/60 text-white rounded flex items-center justify-center text-xs cursor-pointer transition">WA</span>
+                    </div>
+                </div>
+                
+            </div>
+            
+            <div class="border-t border-zinc-800/80 pt-5 flex flex-col sm:flex-row items-center justify-between text-[10px] text-zinc-500 gap-2">
+                <a href="#" class="hover:underline">Политика конфиденциальности</a>
+                <div class="border border-zinc-800 px-3 py-1 rounded text-zinc-400 text-[9px] uppercase tracking-wide">
+                    информационная
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 60
+        });
+
+        // Логика переключения мобильного меню
+        const menuToggle = document.getElementById('menu-toggle');
+        const navbarDefault = document.getElementById('navbar-default');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuToggle.addEventListener('click', () => {
+            navbarDefault.classList.toggle('hidden');
+            if (navbarDefault.classList.contains('hidden')) {
+                menuIcon.className = 'fa-solid fa-bars text-xl';
+            } else {
+                menuIcon.className = 'fa-solid fa-xmark text-xl';
+            }
+        });
+    </script>
+</body>
+</html>
